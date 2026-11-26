@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+header {
+    background-color: #0066ff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.inicio{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(
+        135deg,
+        #000000,
+        #001d3d,
+        #008cff
+    );
+}
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#008cff;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+.conteudo h2{
+    font-size:3.5rem;
+}
+
+.conteudo span{
+    color:#00a2ff;
+}
+
+.conteudo p{
+    margin:20px 0;
+    font-size:1.1rem;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #0066ff;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn:hover{
+    background:#0066cc;
+    transform:scale(1.05);
+}
+
+.card {
+    background-color: #111;
+    border: 1px solid #0066ff;
+    padding: 20px;
+    width: 250px;
+}
+#contato p{
+    margin:10px 0;
+}
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 0 20px #008cff;
+}
+.btn {
+    display: inline-block;
+    background-color: #0066ff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+footer {
+    background-color: #0066ff;
+    text-align: center;
+    padding: 15px;
+}
+button {
+    background-color: #0066ff;
+    color: rgb(0, 0, 0);
+    border: 1px solid #0066ff;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: georgia;
+    border-radius: 30px;
+}
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+img:hover {
+    transform:translateY(-15px);
+    box-shadow:0 0 20px #008cff;
+}
